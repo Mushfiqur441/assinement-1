@@ -3,7 +3,8 @@ import Banner from "./componentes/shared/Banner";
 import Navbar from "./componentes/shared/Navbar";
 import Languages from "./componentes/languages/languages";
 import type { Ilanguages } from "./types/languages";
-import Footer from "./componentes/shared/Footer";
+import Footer from "./componentes/shared/footer";
+
 
 const languagesPromise = async (): Promise<Ilanguages[]> => {
   const res = await fetch("/data.json");
