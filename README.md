@@ -18,7 +18,7 @@ Dev Stack is a simple web application where developers can explore popular progr
 ## Submission Details
 
 - **GitHub Repository Link:** https://github.com/Mushfiqur441/assinement-1
-- **Live Site Link:** https://your-live-site-link.example.com
+- **Live Site Link:** https://assinement-1.netlify.app
 
 ---
 
